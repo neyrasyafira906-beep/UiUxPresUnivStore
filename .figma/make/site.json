@@ -1,0 +1,10 @@
+{
+  "description": "A mobile storefront for President University students and community to shop campus merchandise, claim promotions, track orders, and request custom products.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
