@@ -1,0 +1,6 @@
+# AgentPlat packages this default favicon directly from source without LFS hydration.
+favicon.png -filter -diff -merge -text
+
+# Track the storefront PNGs directly so a plain clone has all preview assets.
+/assets/presuniv-hero.png -filter -diff -merge -text
+/assets/presuniv-products.png -filter -diff -merge -text
